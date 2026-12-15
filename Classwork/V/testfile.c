@@ -2,9 +2,12 @@
 
 void main()
 {
-    printf("Hefgisugjllolo, Worjajshdfisdbfowehriewsnflsdfosld!");
+    print(askljdniasnd);
+    for(askfhisdf);
+    switch(skhbahbs);
+    printf("Hefgisugjllolo, Worjajshdfis11111111111111111111dbfowehriewsnflsdfosld!");
     askjdhafuha
 
 
-    printf("niuwvd");askhafua
+    priakjfbweifbewntf("niuwvd");askhafua
 }
