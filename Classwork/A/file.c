@@ -2,8 +2,9 @@
 
 int main()
 {khfbhsafbahfbafhbhfbakhb
-    printf("Hellojhsa o, Woroooooldddddddddd!");
-
+    for(asdbadajwb);
+    printf("Hellojhsa o, Woro623512535734273425555ooooldddddddddd!");
+    swithc(asjdhaudgaw);
 
     print();dsadasd
 }KJDNbskafbdk
